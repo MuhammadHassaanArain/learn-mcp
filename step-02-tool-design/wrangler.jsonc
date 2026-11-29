@@ -1,0 +1,16 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "learn-mcp-step-02",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-11-28",
+	"kv_namespaces": [
+		{
+			"binding": "NOTES",
+			// Placeholder id so types and local tests work offline. Replace with
+			// the real id printed by `npx wrangler kv namespace create NOTES`
+			// (see `npx wrangler kv namespace list`), or create + bind in one
+			// step with `npx wrangler kv namespace create NOTES --binding NOTES --update-config`.
+			"id": "64e9842fdde34fdda9efe5a543ae3c74"
+		}
+	]
+}
